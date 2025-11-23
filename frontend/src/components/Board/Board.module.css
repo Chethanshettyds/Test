@@ -1,0 +1,85 @@
+.board {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.listsContainer {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  align-items: flex-start;
+}
+
+.error {
+  padding: 24px;
+  color: #333;
+}
+
+.error h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.error p {
+  font-size: 18px;
+}
+
+.boardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+.boardTitle {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  margin: 0;
+}
+
+.boardTitle:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.boardTitleInput {
+  background-color: white;
+  max-width: 400px;
+}
+
+.boardActions {
+  display: flex;
+  gap: 8px;
+}
+
+.colorPickerGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px 0;
+}
+
+.colorPickerOption {
+  width: 100%;
+  height: 60px;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.colorPickerOption:hover {
+  transform: scale(1.05);
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+.colorPickerOptionSelected {
+  border-color: #172b4d;
+  box-shadow: 0 0 0 2px white, 0 0 0 5px #172b4d;
+}
